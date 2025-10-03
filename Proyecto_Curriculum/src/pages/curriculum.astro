@@ -1,0 +1,181 @@
+---
+---
+// Archivo: src/pages/curriculum.astro
+
+<head>
+  <title>Currículum - Atziri Carolina Velazquez Olvera</title>
+  <style>
+    :root {
+      --accent: #2b6cb0;
+      --muted: #6b7280;
+      --bg: #f7fafc;
+      --card: #ffffff;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial;
+      background: var(--bg);
+      margin: 0;
+      padding: 40px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      background: var(--card);
+      box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      padding: 28px 32px;
+      gap: 20px;
+      border-bottom: 1px solid #e5e7eb;
+    }
+
+    header img {
+      width: 120px;
+      height: 120px;
+      border-radius: 12px;
+      object-fit: cover;
+      border: 4px solid #fff;
+      box-shadow: 0 6px 18px rgba(43,108,176,0.12);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 22px;
+      color: #111827;
+    }
+
+    header p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .contact-list {
+      margin-top: 8px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .contact-item {
+      margin-bottom: 4px;
+    }
+
+    .section {
+      padding: 18px 32px;
+      border-top: 1px solid #eef2f7;
+    }
+
+    h2 {
+      margin: 0 0 8px 0;
+      font-size: 16px;
+      color: var(--accent);
+    }
+
+    ul.skills {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    ul.skills li {
+      background: #eef6ff;
+      padding: 6px 10px;
+      border-radius: 8px;
+      color: #0f172a;
+      font-weight: 600;
+      font-size: 13px;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .proyecto p {
+      margin: 6px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    footer {
+      padding: 18px 32px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+  </style>
+</head>
+
+<div class="container">
+  <header>
+    <img src="/imagenes/WhatsApp Image 2025-09-30 at 1.33.18 PM.jpeg" alt="Foto de perfil" />
+    <div>
+      <h1>Atziri Carolina Velazquez Olvera</h1>
+      <p>Estudiante / Ingeniera en Sistemas Computacionales</p>
+      <div class="contact-list" aria-label="Información de contacto">
+        <div class="contact-item"><strong>Domicilio:</strong> Flaviano Ramos #162A</div>
+        <div class="contact-item"><strong>Teléfono:</strong> 3322514832</div>
+        <div class="contact-item"><strong>Email:</strong> 
+          <a href="mailto:l22940425@tlajomulco.tecnm.mx">l22940425@tlajomulco.tecnm.mx</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="section">
+    <h2>Formación Académica</h2>
+    <p>Ingeniería en Sistemas Computacionales — Instituto Tecnológico (en curso)</p>
+  </div>
+
+  <div class="section">
+    <h2>Habilidades</h2>
+    <ul class="skills">
+      <li>Programación: Delphi / Python / JavaScript</li>
+      <li>Bases de datos: PostgreSQL / MySQL</li>
+      <li>Desarrollo web: HTML, CSS, JavaScript</li>
+      <li>Control de versiones: Git</li>
+      <li>Inglés: Dominio (oral y escrito)</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Perfil Profesional</h2>
+    <p>
+      Apasionada por el desarrollo de soluciones de software orientadas a la optimización de procesos y la conservación de recursos. 
+      Experiencia en proyectos académicos relacionados con automatización y gestión de datos. 
+      Capacidad para trabajar en equipo, aprender rápido y comunicar resultados técnicos a audiencias no técnicas.
+    </p>
+  </div>
+
+  <div class="section">
+    <h2>Proyectos Relevantes</h2>
+    <div class="two-col">
+      <div class="proyecto">
+        <strong>HydroLoop</strong>
+        <p>Proyecto para reciclaje de agua fría desde tuberías para ahorro de agua doméstica.</p>
+      </div>
+      <div class="proyecto">
+        <strong>Interfaz de dibujo (Delphi)</strong>
+        <p>Herramienta para dibujar y transformar polígonos regulares con configuraciones personalizables.</p>
+      </div>
+      <div class="proyecto" style="grid-column: 1 / span 2;">
+        <strong>INNOVA 2025 – Trampa de luz LED para plagas agrícolas</strong>
+        <p>Participación en la creación de una trampa de luz LED para plagas de cultivos. Rol como <em>expositora</em> y <em>encargada del plan de negocios</em>.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div><strong>Disponibilidad:</strong> Inmediata</div>
+    <div style="margin-top:6px;"><strong>Referencias:</strong> Disponibles a solicitud.</div>
+  </footer>
+</div>
